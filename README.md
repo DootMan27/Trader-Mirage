@@ -11,7 +11,7 @@ Each wandering trader gets one secret roll when it first appears.
 Chance = (ordinary traders since the last illusioner + 1) x difficulty value, capped at 100%.
 So the base chance and the per-miss increase are the same number, set by difficulty:
 
-  Easy 5%   Normal 10%   Hard 15%
+- Easy 5%  |  Normal 10%  |  Hard 15%
 
 The difficulty is read fresh on every roll, so changing it mid-game is safe; the streak is kept.
 Peaceful: no rolls happen, the streak is untouched, and disguised traders stay disguised
@@ -26,6 +26,6 @@ Commands (permission level 2):
 -  /function trader_mirage:set_easy {value:50}     (FYI: 50 = 5%)
 -  /function trader_mirage:set_normal {value:100}
 -  /function trader_mirage:set_hard {value:150}
--  /function trader_mirage:set_hint {value:0}      (Also FYI: 1 shows the faint particle hint and 0 hides it)
+-  /trigger tm_config
 
 For Minecraft Java 1.21 and above.
