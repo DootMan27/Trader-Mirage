@@ -11,7 +11,7 @@ Each wandering trader gets one secret roll when it first appears.
 Chance = (ordinary traders since the last illusioner + 1) x difficulty value, capped at 100%.
 So the base chance and the per-miss increase are the same number, set by difficulty:
 
-  Easy 5%   Normal 10%   Hard 15%
+- Easy 5%  |  Normal 10%  |  Hard 15%
 
 The difficulty is read fresh on every roll, so changing it mid-game is safe; the streak is kept.
 Peaceful: no rolls happen, the streak is untouched, and disguised traders stay disguised
