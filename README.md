@@ -26,5 +26,6 @@ Commands (permission level 2):
 -  /function trader_mirage:set_easy {value:50}     (FYI: 50 = 5%)
 -  /function trader_mirage:set_normal {value:100}
 -  /function trader_mirage:set_hard {value:150}
+-  /trigger tm_config
 
 For Minecraft Java 1.21 and above.
